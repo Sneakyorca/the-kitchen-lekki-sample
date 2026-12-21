@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Kitchen, Lekki | Barbecue off Freedom Way, Lekki Phase 1</title>
+<meta name="description" content="Grilled catfish, croaker, chicken and turkey with free sides, off Freedom Way in Lekki Phase 1, Lagos. Order or book a table on WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFC72E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FFC72E'/%3E%3Cpath d='M4 16c5-8 14-8 19-1l5-5v12l-5-5c-5 7-14 7-19-1z' fill='%23C4201B'/%3E%3Ccircle cx='10' cy='14.5' r='1.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plantain:#FFC72E;
+  --pepper:#C4201B;
+  --pepper-dark:#A01512;
+  --onion:#3F1230;
+  --onion-soft:#6B4A5F;
+  --pink:#FBE8EE;
+  --line:#D9BCC8;
+  --field:#93707F;
+  --white:#fff;
+  --display:"Agbalumo","Cooper Black",Georgia,serif;
+  --body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --pad:clamp(1.25rem,4.5vw,4rem);
+  --gap-section:clamp(4rem,9vw,7.5rem);
+  --r:10px;
+  --head:64px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head) + 16px);-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1.0625rem/1.55 var(--body);color:var(--onion);background:var(--white)}
+img{display:block;width:100%}
+h1,h2,h3,p,dl,dd,fieldset{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(2.3rem,1.6rem + 3vw,4rem)}
+a{color:inherit;text-underline-offset:.2em}
+button,input,textarea{font:inherit;color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--onion);outline-offset:3px}
+.on-dark :focus-visible{outline-color:var(--plantain)}
+.wrap{max-width:1360px;margin-inline:auto;padding-inline:var(--pad)}
+.skip{position:absolute;left:1rem;top:-6rem;z-index:50;background:var(--onion);color:#fff;padding:.7rem 1rem}
+.skip:focus{top:1rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* Anything the restaurant still has to confirm */
+.ph{text-decoration:underline dotted 2px;text-underline-offset:.25em;text-decoration-color:var(--pepper)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:.7rem 1.4rem;border:2px solid transparent;border-radius:var(--r);font-weight:700;line-height:1.2;text-decoration:none;cursor:pointer}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-main{background:var(--pepper);color:#fff}
+.btn-main:hover{background:var(--pepper-dark)}
+.btn-line{background:transparent;border-color:var(--onion)}
+.btn-line:hover{background:var(--onion);color:#fff}
+
+/* Preview banner */
+.preview{display:flex;align-items:center;gap:.75rem;background:var(--onion);color:#fff;padding:.35rem .5rem .35rem max(var(--pad),calc((100vw - 1360px)/2 + var(--pad)));font-size:.875rem;line-height:1.35}
+.preview p{flex:1}
+.preview button{flex:none;width:44px;height:44px;border:0;background:none;color:#fff;cursor:pointer;display:grid;place-items:center}
+.preview svg{width:18px;height:18px}
+
+/* Header */
+.site-head{position:sticky;top:0;z-index:20;background:var(--plantain)}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;min-height:var(--head);gap:1rem}
+.brand{font-family:var(--display);font-size:1.2rem;text-decoration:none;white-space:nowrap}
+.site-head nav{display:flex;gap:clamp(.9rem,2.5vw,2.2rem)}
+.site-head nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+.site-head nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.site-head .wide,.site-head .mid{display:none}
+@media (min-width:375px){.site-head .mid{display:flex}}
+
+/* Hero: a painted signboard next to the grill */
+.hero{background:var(--plantain);display:grid}
+.hero-copy{padding:clamp(1.5rem,5vw,3rem) var(--pad) 2rem}
+.hero h1{font-size:clamp(4.1rem,21vw,6.5rem);line-height:.88;color:var(--pepper);
+  text-shadow:1px 1px var(--onion),2px 2px var(--onion),3px 3px var(--onion),4px 4px var(--onion),5px 5px var(--onion)}
+.hero h1 span{display:block}
+.hero p{margin-top:2.4rem;font-size:clamp(1.2rem,1rem + .9vw,1.55rem);line-height:1.4;max-width:25em;font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.hero-photo{position:relative;overflow:hidden;height:min(74vw,460px)}
+.hero-photo img{position:absolute;left:0;bottom:0;height:132%;object-fit:cover;object-position:32% 100%}
+
+/* Menu */
+.menu{padding-block:var(--gap-section)}
+.menu-head{display:grid;gap:.9rem;margin-bottom:clamp(2rem,4vw,3.25rem)}
+.menu-head p{font-size:1.2rem;max-width:34em}
+.dishes{list-style:none;margin:0;padding:0;display:grid;gap:2.75rem}
+.dish img{aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.dish-row{display:grid;grid-template-columns:1fr auto;gap:.35rem 1rem;align-items:start;margin-top:1rem}
+.dish h3{font-size:clamp(1.65rem,1.3rem + 1.1vw,2.2rem)}
+.price{font-family:var(--display);font-size:clamp(1.65rem,1.3rem + 1.1vw,2.2rem);line-height:1.05;color:var(--pepper)}
+.dish-row p{margin-top:.25rem;color:var(--onion-soft);max-width:30em}
+.add{grid-column:1/-1;justify-self:start;margin-top:.6rem;min-height:46px;padding-block:.5rem}
+.add.is-added{background:var(--onion);color:#fff}
+.more{margin-top:clamp(2.5rem,5vw,4rem);padding-top:1.4rem;border-top:2px solid var(--onion);font-size:1.15rem}
+.more strong{font-family:var(--display);font-weight:400;font-size:1.4rem;margin-right:.35rem}
+
+/* Why people come */
+.why{background:var(--onion);color:#fff;display:grid}
+.why-photo img{height:min(90vw,480px);object-fit:cover;object-position:50% 45%;filter:brightness(1.35)}
+.why-copy{padding:clamp(3rem,7vw,6.5rem) var(--pad)}
+.why dl{margin-top:2.25rem;display:grid;gap:1.9rem}
+.why dt{font-family:var(--display);font-size:clamp(1.6rem,1.3rem + 1.2vw,2.3rem);line-height:1.1;color:var(--plantain)}
+.why dd{margin-top:.65rem;font-size:1.125rem;max-width:32em}
+.since{margin-top:2.5rem;max-width:32em;color:#EBD3DD}
+
+/* Order form */
+.order{background:var(--pink);padding-block:var(--gap-section)}
+.order-grid{display:grid;gap:2.25rem}
+.order-intro p{margin-top:1.4rem;font-size:1.15rem;max-width:28em}
+form{display:grid;gap:1.6rem}
+fieldset{border:0;padding:0;min-width:0}
+label,legend{font-weight:700;padding:0}
+.hint{color:var(--onion-soft);font-size:.975rem}
+.field{display:grid;gap:.4rem;align-content:start;min-width:0}
+.two{display:grid;gap:1.6rem}
+input[type=text],input[type=tel],input[type=number],input[type=datetime-local],textarea{width:100%;min-width:0;min-height:52px;padding:.7rem .9rem;background:#fff;border:1.5px solid var(--field);border-radius:var(--r);-webkit-appearance:none;appearance:none}
+textarea{min-height:110px;resize:vertical}
+input:focus-visible,textarea:focus-visible{outline-offset:0}
+[aria-invalid=true]{border-color:var(--pepper)!important;border-width:2px!important}
+.err{color:var(--pepper-dark);font-weight:600;font-size:.975rem}
+.err:empty{display:none}
+.choice{display:grid;grid-template-columns:1fr 1fr;margin-top:.5rem;border:1.5px solid var(--field);border-radius:var(--r);background:#fff;overflow:hidden}
+.choice label{position:relative;cursor:pointer}
+.choice input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.choice span{display:grid;place-items:center;min-height:52px;padding:.5rem;text-align:center}
+.choice input:checked+span{background:var(--onion);color:#fff}
+.choice input:focus-visible+span{outline:3px solid var(--pepper);outline-offset:-5px;border-radius:var(--r)}
+.picks{list-style:none;margin:.4rem 0 0;padding:0;border-top:1.5px solid var(--line)}
+.picks li{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:1.5px solid var(--line)}
+.step{display:flex;align-items:center}
+.step button{width:44px;height:44px;border:1.5px solid var(--field);border-radius:var(--r);background:#fff;font-size:1.4rem;line-height:1;cursor:pointer}
+.step button:hover{background:var(--onion);color:#fff}
+.step button:disabled{opacity:.4;cursor:default;background:#fff;color:inherit}
+.step output{width:2.6rem;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.send{width:100%}
+.done{background:#fff;border-radius:var(--r);padding:1.1rem 1.25rem}
+.done pre{margin:.8rem 0 0;padding-top:.8rem;border-top:1.5px solid var(--line);white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
+
+/* Find us */
+.find{padding-block:var(--gap-section)}
+.find-grid{display:grid;gap:2.25rem}
+.find h3{font-size:1.5rem;margin-top:2rem}
+.find address,.find h3+p{font-style:normal;margin-top:.7rem;font-size:1.125rem}
+.hours{width:100%;max-width:26rem;border-collapse:collapse;margin-top:.5rem}
+.hours th,.hours td{padding:.6rem 0;border-bottom:1.5px solid var(--line);text-align:left;font-weight:400}
+.hours td{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.confirm{font:600 .95rem var(--body);background:var(--plantain);padding:.15rem .5rem;border-radius:5px;margin-left:.4rem;vertical-align:.2em;white-space:nowrap}
+.map{width:100%;height:360px;border:0;border-radius:var(--r);background:var(--pink);display:block}
+.map-link{display:inline-flex;align-items:center;min-height:44px;margin-top:.5rem;font-weight:700}
+
+/* Footer */
+.foot{background:var(--onion);color:#fff;padding-block:2.75rem 2.5rem}
+.foot .wrap{display:grid;gap:1.4rem}
+.foot-name{font-family:var(--display);font-size:clamp(2rem,1.5rem + 2vw,3rem);line-height:1;color:var(--plantain)}
+.social{display:flex;gap:.5rem;list-style:none;margin:0 0 0 -.6rem;padding:0}
+.social a{display:grid;place-items:center;width:46px;height:46px;border-radius:var(--r)}
+.social a:hover{background:var(--pepper)}
+.social svg{width:25px;height:25px}
+.foot-small{display:flex;flex-wrap:wrap;gap:.3rem 1.75rem}
+
+/* Running order, appears once something is added */
+.bar{position:fixed;inset:auto 0 0 0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:1rem;background:var(--onion);color:#fff;padding:.6rem var(--pad) calc(.6rem + env(safe-area-inset-bottom));font-weight:600;transition:transform .25s ease-out,visibility .25s}
+.bar.off{transform:translateY(110%);visibility:hidden}
+.bar .btn{min-height:46px;padding-block:.5rem}
+
+@media (max-width:460px){
+  .hero-actions .btn{flex:1 1 auto;padding-inline:1rem}
+}
+@media (min-width:640px){
+  .two{grid-template-columns:1fr 1fr;gap:1.25rem}
+  .site-head .wide{display:flex}
+}
+@media (min-width:760px){
+  .dishes{grid-template-columns:repeat(12,1fr);gap:3.5rem clamp(1.5rem,3vw,2.5rem)}
+  .dish{grid-column:span 5}
+  .dish.big{grid-column:span 7}
+  .dish img{aspect-ratio:auto;height:clamp(280px,33vw,460px)}
+}
+@media (min-width:960px){
+  .brand{font-size:1.5rem}
+  .hero{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);min-height:min(calc(100svh - var(--head) - 52px),760px)}
+  .hero-copy{align-self:center;padding-block:3rem;padding-left:max(var(--pad),calc((100vw - 1360px)/2 + var(--pad)))}
+  .hero h1{font-size:clamp(5.6rem,9.6vw,9.4rem);
+    text-shadow:1px 1px var(--onion),2px 2px var(--onion),3px 3px var(--onion),4px 4px var(--onion),5px 5px var(--onion),6px 6px var(--onion),7px 7px var(--onion),8px 8px var(--onion)}
+  .hero-photo{height:auto}
+  .why-photo{position:relative}
+  .why-photo img{position:absolute;inset:0;height:100%}
+  .menu-head{grid-template-columns:1fr 1fr;align-items:end}
+  .why{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
+  .order-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(3rem,7vw,7rem)}
+  .order-intro{position:sticky;top:calc(var(--head) + 2rem);align-self:start}
+  .find-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(3rem,7vw,7rem)}
+  .map{height:100%;min-height:480px}
+  .map-col{display:flex;flex-direction:column}
+  .map-link{align-self:start}
+  .foot .wrap{grid-template-columns:1fr auto;align-items:center}
+  .foot-small{grid-column:1/-1}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .bar{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="preview" id="preview" role="region" aria-label="Preview notice">
+  <p>Sample website preview. Photos are stock images; prices and contact details are placeholders.</p>
+  <button type="button" id="preview-close" aria-label="Dismiss this notice"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15"/></svg></button>
+</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#main">The Kitchen, Lekki</a>
+    <nav aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a class="wide" href="#why">Why people come</a>
+      <a href="#order">Order</a>
+      <a class="mid" href="#find">Find us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-copy">
+      <h1><span>The</span> <span>Kitchen,</span> <span>Lekki</span></h1>
+      <p>Lekki barbecue the way you want it: hot off the grill, fairly priced, with sides on the house.</p>
+      <div class="hero-actions">
+        <a class="btn btn-main" href="#menu">See the menu</a>
+        <a class="btn btn-line" data-wa href="#order"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.25-.1-1.450-.7-1.700-.8s-.4-.1-.55.1-.65.8-.8 1-.3.2-.5.05a6.700 6.700 0 0 1-3.350-2.900c-.25-.45.25-.4.7-1.350a.45.45 0 0 0 0-.4l-.75-1.800c-.2-.5-.4-.4-.55-.4h-.5a.9.9 0 0 0-.65.3 2.750 2.750 0 0 0-.85 2.050 4.800 4.800 0 0 0 1 2.500 10.900 10.900 0 0 0 4.200 3.700c1.550.65 2.150.7 2.950.6a2.500 2.500 0 0 0 1.650-1.150 2 2 0 0 0 .15-1.150c-.05-.1-.2-.2-.45-.3z"/></svg>Order on WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=1200&q=75"
+        srcset="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=75 800w, https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=1400&q=75 1400w, https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=2200&q=70 2200w"
+        sizes="(min-width:960px) 80vw, 130vw" fetchpriority="high"
+        alt="Skewers of browned meat smoking over an outdoor charcoal grill, with people standing behind it">
+    </div>
+  </section>
+
+  <section class="menu" id="menu" aria-labelledby="menu-h">
+    <div class="wrap">
+      <div class="menu-head">
+        <h2 id="menu-h">Pick your grill</h2>
+        <p>Every order comes with free sides. Prices are <span class="ph">to be confirmed by the restaurant</span>.</p>
+      </div>
+      <ul class="dishes">
+        <li class="dish big">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1665332195309-9d75071138f0?rect=1050,0,3322,2170&auto=format&fit=crop&w=1200&q=75"
+            srcset="https://images.unsplash.com/photo-1665332195309-9d75071138f0?rect=1050,0,3322,2170&auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1665332195309-9d75071138f0?rect=1050,0,3322,2170&auto=format&fit=crop&w=1500&q=75 1500w" sizes="(min-width:760px) 56vw, 92vw"
+            alt="Whole grilled fish topped with chopped herbs on a wooden board, beside a dish of jollof rice with sliced peppers and a few cherry tomatoes">
+          <div class="dish-row">
+            <h3>Grilled catfish</h3><span class="price ph">₦X</span>
+            <p>Grilled whole and served hot, made for sharing.</p>
+            <button class="btn btn-line add" type="button" data-add="catfish">Add to order</button>
+          </div>
+        </li>
+        <li class="dish">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1592011432621-f7f576f44484?auto=format&fit=crop&w=1000&q=75"
+            srcset="https://images.unsplash.com/photo-1592011432621-f7f576f44484?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1592011432621-f7f576f44484?auto=format&fit=crop&w=1400&q=75 1400w" sizes="(min-width:760px) 50vw, 92vw"
+            style="object-position:55% 60%" alt="Seasoned chicken wings with dark char marks cooking on a barbecue grill">
+          <div class="dish-row">
+            <h3>Grilled chicken</h3><span class="price ph">₦X</span>
+            <p>Well seasoned, with a proper char on the skin.</p>
+            <button class="btn btn-line add" type="button" data-add="chicken">Add to order</button>
+          </div>
+        </li>
+        <li class="dish">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1606728035253-49e8a23146de?auto=format&fit=crop&w=1000&q=75"
+            srcset="https://images.unsplash.com/photo-1606728035253-49e8a23146de?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1606728035253-49e8a23146de?auto=format&fit=crop&w=1400&q=75 1400w" sizes="(min-width:760px) 50vw, 92vw"
+            alt="Whole roast turkey with crisp, dark golden skin on a white platter">
+          <div class="dish-row">
+            <h3>Grilled turkey</h3><span class="price ph">₦X</span>
+            <p>Big, meaty pieces, crisp outside and juicy inside.</p>
+            <button class="btn btn-line add" type="button" data-add="turkey">Add to order</button>
+          </div>
+        </li>
+        <li class="dish big">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1665401015549-712c0dc5ef85?auto=format&fit=crop&w=1200&q=75"
+            srcset="https://images.unsplash.com/photo-1665401015549-712c0dc5ef85?auto=format&fit=crop&w=700&q=75 700w, https://images.unsplash.com/photo-1665401015549-712c0dc5ef85?auto=format&fit=crop&w=1500&q=75 1500w" sizes="(min-width:760px) 56vw, 92vw"
+            alt="Whole cooked fish sprinkled with herbs on a white plate, surrounded by lemon slices, sliced tomato and red onion">
+          <div class="dish-row">
+            <h3>Grilled croaker</h3><span class="price ph">₦X</span>
+            <p>Firm white fish, scored and grilled whole.</p>
+            <button class="btn btn-line add" type="button" data-add="croaker">Add to order</button>
+          </div>
+        </li>
+      </ul>
+      <p class="more"><strong>More on the menu</strong> <span class="ph">Other dishes, sides and drinks to be added by the restaurant.</span></p>
+    </div>
+  </section>
+
+  <section class="why on-dark" id="why" aria-labelledby="why-h">
+    <div class="why-photo">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1529563021893-cc83c992d75d?auto=format&fit=crop&w=1200&q=75"
+        srcset="https://images.unsplash.com/photo-1529563021893-cc83c992d75d?auto=format&fit=crop&w=800&q=75 800w, https://images.unsplash.com/photo-1529563021893-cc83c992d75d?auto=format&fit=crop&w=1400&q=75 1400w" sizes="(min-width:960px) 45vw, 100vw"
+        alt="A hand turning a fan of meat skewers over glowing charcoal as smoke rises">
+    </div>
+    <div class="why-copy">
+      <h2 id="why-h">Why people come</h2>
+      <dl>
+        <div><dt>It’s affordable</dt><dd>Good barbecue at prices that work for a weeknight, not only a birthday.</dd></div>
+        <div><dt>It’s fresh off the grill</dt><dd>Fish, chicken and turkey, grilled rather than fried. Tasty, and a healthier plate too.</dd></div>
+        <div><dt>The sides are free</dt><dd>Order your fish or meat and the sides come with it. Nothing extra to pay.</dd></div>
+      </dl>
+      <p class="since">Serving Lekki Phase 1 since 2016, with a team of 20 or more.</p>
+    </div>
+  </section>
+
+  <section class="order" id="order" aria-labelledby="order-h">
+    <div class="wrap order-grid">
+      <div class="order-intro">
+        <h2 id="order-h">Order or reserve a table</h2>
+        <p>Fill this in and WhatsApp opens with your message ready. Press send, and the restaurant replies to confirm.</p>
+      </div>
+      <form id="form" novalidate>
+        <fieldset>
+          <legend>What would you like to do?</legend>
+          <div class="choice">
+            <label><input type="radio" name="type" value="order" checked><span>Order food</span></label>
+            <label><input type="radio" name="type" value="table"><span>Reserve a table</span></label>
+          </div>
+        </fieldset>
+
+        <div class="two">
+          <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-e"><p class="err" id="name-e"></p></div>
+          <div class="field"><label for="phone">Phone</label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" aria-describedby="phone-e"><p class="err" id="phone-e"></p></div>
+        </div>
+
+        <fieldset id="items" tabindex="-1" aria-describedby="items-e">
+          <legend id="items-l">Items</legend>
+          <ul class="picks" id="picks"></ul>
+          <p class="err" id="items-e"></p>
+        </fieldset>
+
+        <fieldset id="how">
+          <legend>Pickup or delivery?</legend>
+          <div class="choice">
+            <label><input type="radio" name="how" value="Pickup" checked><span>Pickup</span></label>
+            <label><input type="radio" name="how" value="Delivery"><span>Delivery</span></label>
+          </div>
+        </fieldset>
+
+        <div class="two">
+          <div class="field"><label for="time" id="time-l">Pickup time</label><input type="datetime-local" id="time" name="time" aria-describedby="time-e"><p class="err" id="time-e"></p></div>
+          <div class="field"><label for="people">Number of people</label><input type="number" id="people" name="people" min="1" max="200" inputmode="numeric" value="2" aria-describedby="people-e"><p class="err" id="people-e"></p></div>
+        </div>
+
+        <div class="field"><label for="notes">Notes <span class="hint">(optional)</span></label><p class="hint" id="notes-h">How much pepper, allergies, or anything else.</p><textarea id="notes" name="notes" aria-describedby="notes-h notes-e"></textarea><p class="err" id="notes-e"></p></div>
+
+        <button class="btn btn-main send" type="submit">Continue on WhatsApp</button>
+        <div class="done" id="done" role="status" hidden></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="find" id="find" aria-labelledby="find-h">
+    <div class="wrap find-grid">
+      <div>
+        <h2 id="find-h">Find us off Freedom Way</h2>
+        <h3>Address</h3>
+        <address><span class="ph">[Street number and name]</span><br>Off Freedom Way, Lekki Phase 1, Lagos</address>
+        <h3>Opening hours <span class="confirm">to confirm</span></h3>
+        <table class="hours">
+          <tr><th scope="row">Monday to Thursday</th><td class="ph">11am to 10pm</td></tr>
+          <tr><th scope="row">Friday and Saturday</th><td class="ph">11am to 11pm</td></tr>
+          <tr><th scope="row">Sunday</th><td class="ph">1pm to 10pm</td></tr>
+        </table>
+        <h3>Phone and WhatsApp</h3>
+        <p class="ph">+234 XXX XXX XXXX</p>
+      </div>
+      <div class="map-col">
+        <iframe class="map" loading="lazy" title="Map of Freedom Way, Lekki Phase 1, Lagos" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Freedom+Way,+Lekki+Phase+1,+Lagos,+Nigeria&z=15&output=embed"></iframe>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Freedom+Way,+Lekki+Phase+1,+Lagos" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot on-dark">
+  <div class="wrap">
+    <p class="foot-name">The Kitchen, Lekki</p>
+    <ul class="social" aria-label="Social media (placeholder links)">
+      <li><a href="#" data-soon aria-label="Instagram (placeholder)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.200"/><circle cx="17.200" cy="6.800" r=".7" fill="currentColor"/></svg></a></li>
+      <li><a href="#" data-soon aria-label="Facebook (placeholder)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.700 22v-8.300h2.800l.5-3.400h-3.300V8.200c0-1 .4-1.800 1.900-1.800H17V3.300A17 17 0 0 0 14.700 3c-2.700 0-4.500 1.700-4.500 4.700v2.600H7.200v3.400h3V22z"/></svg></a></li>
+      <li><a href="#" data-soon aria-label="TikTok (placeholder)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 2h-3.400v13.500a2.700 2.700 0 1 1-2.700-2.700c.3 0 .6 0 .8.100V9.400a6.200 6.200 0 1 0 5.300 6.100V8.600a7.500 7.500 0 0 0 4.400 1.400V6.600A4.400 4.400 0 0 1 16 2z"/></svg></a></li>
+    </ul>
+    <div class="foot-small"><span>© 2026 The Kitchen, Lekki</span><span>Sample design by Abdulmaleek</span></div>
+  </div>
+</footer>
+
+<div class="bar on-dark off" id="bar"><span id="bar-text" role="status"></span><a class="btn btn-main" href="#order">Finish order</a></div>
+
+<script>
+// The restaurant's WhatsApp number: international format, digits only, no + (e.g. 2348012345678)
+const WHATSAPP_NUMBER = "234XXXXXXXXXX";
+
+const $ = id => document.getElementById(id);
+const waLink = text => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+
+document.querySelectorAll("[data-wa]").forEach(a => {
+  a.href = waLink("Hello The Kitchen, Lekki. I'd like to place an order.");
+  a.target = "_blank"; a.rel = "noopener";
+});
+document.querySelectorAll("[data-soon]").forEach(a => a.addEventListener("click", e => e.preventDefault()));
+
+/* Preview banner */
+const KEY = "kitchen-preview-dismissed";
+try { if (localStorage.getItem(KEY)) $("preview").hidden = true; } catch {}
+$("preview-close").addEventListener("click", () => {
+  $("preview").hidden = true;
+  try { localStorage.setItem(KEY, "1"); } catch {}
+});
+
+/* Order quantities, shared by the menu buttons, the form and the bar */
+const DISHES = { catfish: "Grilled catfish", chicken: "Grilled chicken", turkey: "Grilled turkey", croaker: "Grilled croaker" };
+const qty = Object.fromEntries(Object.keys(DISHES).map(k => [k, 0]));
+const form = $("form");
+let formInView = false;
+
+$("picks").innerHTML = Object.entries(DISHES).map(([k, name]) => `
+  <li><span>${name}</span><span class="step">
+    <button type="button" data-k="${k}" data-d="-1" aria-label="Remove one ${name.toLowerCase()}">−</button>
+    <output id="q-${k}" aria-label="${name} quantity">0</output>
+    <button type="button" data-k="${k}" data-d="1" aria-label="Add one ${name.toLowerCase()}">+</button>
+  </span></li>`).join("");
+
+function change(k, d) {
+  qty[k] = Math.min(50, Math.max(0, qty[k] + d));
+  if (d > 0) setError("items", "");
+  render();
+}
+function render() {
+  let total = 0;
+  for (const k in qty) {
+    total += qty[k];
+    $("q-" + k).textContent = qty[k];
+    document.querySelector(`[data-k="${k}"][data-d="-1"]`).disabled = !qty[k];
+    const b = document.querySelector(`[data-add="${k}"]`);
+    b.textContent = qty[k] ? `Added: ${qty[k]}. Add another` : "Add to order";
+    b.classList.toggle("is-added", qty[k] > 0);
+  }
+  if (total) $("bar-text").textContent = `${total} ${total === 1 ? "item" : "items"} in your order`;
+  $("bar").classList.toggle("off", !total || formInView);
+}
+$("picks").addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if (b) change(b.dataset.k, +b.dataset.d);
+});
+document.querySelectorAll("[data-add]").forEach(b => b.addEventListener("click", () => change(b.dataset.add, 1)));
+new IntersectionObserver(([en]) => { formInView = en.isIntersecting || en.boundingClientRect.top < 0; render(); }).observe($("order"));
+
+/* Form */
+const picked = n => form.querySelector(`[name="${n}"]:checked`).value;
+function setError(id, msg) {
+  $(id + "-e").textContent = msg;
+  if (id !== "items") msg ? $(id).setAttribute("aria-invalid", "true") : $(id).removeAttribute("aria-invalid");
+}
+function syncForm() {
+  const table = picked("type") === "table", delivery = picked("how") === "Delivery";
+  $("how").hidden = table;
+  $("items-l").textContent = table ? "Items (optional, to order ahead)" : "Items";
+  $("time-l").textContent = table ? "Arrival time" : delivery ? "Delivery time" : "Pickup time";
+  $("notes-h").textContent = !table && delivery ? "Please include your delivery address, plus how much pepper or any allergies." : "How much pepper, allergies, or anything else.";
+  document.querySelector('label[for="notes"] .hint').textContent = !table && delivery ? "(with delivery address)" : "(optional)";
+  if (table) setError("items", "");
+  setError("notes", "");
+}
+form.addEventListener("change", e => { if (e.target.type === "radio") syncForm(); });
+form.addEventListener("input", e => { if ($(e.target.id + "-e")) setError(e.target.id, ""); $("done").hidden = true; });
+
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const table = picked("type") === "table", how = picked("how");
+  const v = id => $(id).value.trim();
+  const items = Object.keys(qty).filter(k => qty[k]).map(k => `${qty[k]} x ${DISHES[k]}`);
+  const people = Number(v("people"));
+
+  const checks = [
+    ["name", v("name") ? "" : "Enter your name."],
+    ["phone", v("phone").replace(/\D/g, "").length >= 10 ? "" : "Enter a phone number with at least 10 digits."],
+    ["items", table || items.length ? "" : "Add at least one item with the + buttons."],
+    ["time", !v("time") ? "Choose a day and time." : new Date(v("time")) < new Date() ? "That time has passed. Choose a later one." : ""],
+    ["people", Number.isInteger(people) && people >= 1 && people <= 200 ? "" : "Enter a number from 1 to 200."],
+    ["notes", !table && how === "Delivery" && !v("notes") ? "Add your delivery address here." : ""]
+  ];
+  checks.forEach(([id, msg]) => setError(id, msg));
+  const bad = checks.find(c => c[1]);
+  if (bad) { $("done").hidden = true; $(bad[0]).focus(); return; }
+
+  const when = new Date(v("time")).toLocaleString("en-GB", { weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit", hour12: true });
+  const text = [
+    `Hello The Kitchen, Lekki. I'd like to ${table ? "reserve a table" : "place an order"}.`, "",
+    `Name: ${v("name")}`,
+    `Phone: ${v("phone")}`,
+    items.length && `Items: ${items.join(", ")}`,
+    `${table ? "Arrival" : how} time: ${when}`,
+    `Number of people: ${people}`,
+    v("notes") && `Notes: ${v("notes")}`
+  ].filter(l => l || l === "").join("\n");
+
+  const url = waLink(text);
+  window.open(url, "_blank", "noopener");
+  const done = $("done");
+  done.innerHTML = `<p><strong>Your message is ready.</strong> If WhatsApp didn't open, <a href="" target="_blank" rel="noopener">open it here</a>.</p><pre></pre>`;
+  done.querySelector("a").href = url;
+  done.querySelector("pre").textContent = text;
+  done.hidden = false;
+});
+
+syncForm();
+render();
+</script>
+</body>
+</html>
