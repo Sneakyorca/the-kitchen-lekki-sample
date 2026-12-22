@@ -41,12 +41,14 @@ The fish photos show whole fish, but not confirmed catfish or croaker, and the t
 - **Free sides** are mentioned but not listed, because the listing doesn't say what they are.
 - **Delivery** is offered in the form as an option. Confirm that the restaurant delivers.
 - **The form** stores and sends nothing itself. It opens WhatsApp with the message typed in, and the customer presses send. It also shows the message on the page, with a link in case the new tab is blocked.
-- "Add to order" on a menu card fills in the form. Items are optional when reserving a table. For delivery, the address goes in the notes.
+- "Add to order" on a menu card fills in the order docket. Items are optional when reserving a table. For delivery, the address goes in the notes.
 
 ## Design
 
-- **Colours** come from the plate: plantain `#FFC72E`, pepper `#C4201B`, red onion `#3F1230`, onion pink `#FBE8EE`, and white.
-- **Type:** Agbalumo, a display face by a Nigerian designer, set like Lagos sign-painting in the hero, with Hanken Grotesk for reading. Both are free from Google Fonts.
+- **Idea:** the page is a table with an order docket lying on it. On desktop the paper docket stays beside the page and fills in as dishes are added, including a "Sides, on the house ₦0" line. On phones it sits in the page, with a bar at the bottom to jump to it.
+- **Colours:** banana leaf `#DCE8C4` and `#C6D7A6`, olive ink `#20291A`, moss `#4C5A3C`, white paper, and ember `#C2410C` for main buttons, errors and placeholder marks.
+- **Type:** Anek Latin from Google Fonts, one family. Headings use its wide cut, everything else the normal width. The name is 52px at most, section headings 28px, text 16px.
+- **Layout:** made to differ from the other samples (First Link, Freshlook, Gadiel, Matel Cakes, Ultra Tresses), which share a split hero and a photo mosaic. This one has a full-width grill photo under the docket and a list-style menu like a food delivery app.
 
 ## Deploy
 
