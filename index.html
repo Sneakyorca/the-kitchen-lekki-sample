@@ -87,7 +87,7 @@ button,input,textarea{font:inherit;color:inherit}
 .dish img{border-radius:var(--photo-r);height:100%;min-height:148px;max-height:190px}
 .dish-text p{margin-top:.2rem;color:var(--moss);line-height:1.4}
 .dish-text .price{margin-top:.45rem;font-size:1.0625rem;color:var(--ink);font-weight:600}
-.with{font-weight:400;color:var(--moss)}
+.with{display:block;font-weight:400;color:var(--moss)}
 .dish-text .btn{margin-top:.7rem}
 .more{margin-top:2.25rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
 .more p{margin-top:.25rem;color:var(--moss)}
@@ -124,6 +124,7 @@ form{display:grid;gap:.9rem;margin-top:.9rem}
 .picks .house span:last-child{padding-right:.8rem}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
 .time-people{grid-template-columns:1fr 5rem}
+.time-people:has(#people-f[hidden]){grid-template-columns:1fr}
 .field{min-width:0;display:grid;align-content:start;gap:.2rem}
 .field label{font-weight:500;font-size:.9375rem}
 .field input,textarea{width:100%;min-width:0;min-height:44px;padding:.5rem .7rem;border:1px solid #7D8A6B;border-radius:var(--ctl);background:#fff;-webkit-appearance:none;appearance:none}
@@ -144,10 +145,6 @@ textarea{resize:vertical;display:block}
 .find h3{font-size:1rem}
 .find h3:not(:first-child){margin-top:1.250rem}
 .find address{font-style:normal}
-.hours{width:100%;border-collapse:collapse;margin-top:.25rem}
-.hours th,.hours td{padding:.45rem 0;border-bottom:1px solid var(--rule);text-align:left;font-weight:400}
-.hours td{text-align:right;font-variant-numeric:tabular-nums}
-.confirm{display:inline-block;font-stretch:100%;font-weight:500;font-size:.875rem;letter-spacing:0;background:var(--paper);color:var(--ember-dark);padding:.1rem .45rem;border-radius:4px;margin-left:.3rem}
 .map{display:block;width:100%;height:320px;border:0;border-radius:var(--photo-r);background:var(--leaf-deep);margin-top:1.75rem}
 .map-link{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
 
@@ -167,6 +164,7 @@ textarea{resize:vertical;display:block}
   .dish{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,3vw,2.5rem);align-items:center}
   .dish img{height:clamp(210px,19vw,270px);max-height:none}
   .dish h3{font-size:1.375rem}
+  .with{display:inline}
   .dish-text p{max-width:24em}
   .find-facts{grid-template-columns:1fr 1.250fr;gap:3rem}
   .why{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(1.5rem,3vw,2.5rem);align-items:center}
@@ -218,7 +216,7 @@ textarea{resize:vertical;display:block}
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="preview" id="preview" role="region" aria-label="Preview notice">
-  <p>Sample website preview. Photos are stock images; prices and contact details are placeholders.</p>
+  <p>Sample website preview. Photos are stock images. Prices, opening hours, street address and phone number are still to be confirmed, and WhatsApp messages go to the designer.</p>
   <button type="button" id="preview-close" aria-label="Dismiss this notice"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14"/></svg></button>
 </div>
 
@@ -253,7 +251,7 @@ textarea{resize:vertical;display:block}
           <div class="dish-text">
             <h3>Grilled catfish</h3>
             <p>Grilled whole and served hot, made for sharing.</p>
-            <p class="price"><span class="ph">₦X</span> <span class="with">with free sides</span></p>
+            <p class="price">Price on request <span class="with">with free sides</span></p>
             <button class="btn btn-quiet" type="button" data-add="catfish">Add to order</button>
           </div>
         </li>
@@ -262,16 +260,16 @@ textarea{resize:vertical;display:block}
           <div class="dish-text">
             <h3>Grilled chicken</h3>
             <p>Well seasoned, with a proper char on the skin.</p>
-            <p class="price"><span class="ph">₦X</span> <span class="with">with free sides</span></p>
+            <p class="price">Price on request <span class="with">with free sides</span></p>
             <button class="btn btn-quiet" type="button" data-add="chicken">Add to order</button>
           </div>
         </li>
         <li class="dish">
-          <img loading=lazy src="https://images.unsplash.com/photo-1606728035253-49e8a23146de?auto=format&fit=crop&q=75&w=900" srcset="https://images.unsplash.com/photo-1606728035253-49e8a23146de?auto=format&fit=crop&q=75&w=500 500w, https://images.unsplash.com/photo-1606728035253-49e8a23146de?auto=format&fit=crop&q=75&w=900 900w, https://images.unsplash.com/photo-1606728035253-49e8a23146de?auto=format&fit=crop&q=75&w=1400 1400w" sizes="(min-width:700px) 420px, 130px" alt="Whole roast turkey with crisp, dark golden skin on a white platter">
+          <img loading=lazy src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&q=75&w=900" srcset="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&q=75&w=500 500w, https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&q=75&w=900 900w, https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&q=75&w=1400 1400w" sizes="(min-width:700px) 420px, 130px" alt="Two grilled fillets with dark char marks on a wooden board, with lemon slices, rosemary and grilled vegetables">
           <div class="dish-text">
             <h3>Grilled turkey</h3>
             <p>Big, meaty pieces, crisp outside and juicy inside.</p>
-            <p class="price"><span class="ph">₦X</span> <span class="with">with free sides</span></p>
+            <p class="price">Price on request <span class="with">with free sides</span></p>
             <button class="btn btn-quiet" type="button" data-add="turkey">Add to order</button>
           </div>
         </li>
@@ -280,12 +278,12 @@ textarea{resize:vertical;display:block}
           <div class="dish-text">
             <h3>Grilled croaker</h3>
             <p>Firm white fish, scored and grilled whole.</p>
-            <p class="price"><span class="ph">₦X</span> <span class="with">with free sides</span></p>
+            <p class="price">Price on request <span class="with">with free sides</span></p>
             <button class="btn btn-quiet" type="button" data-add="croaker">Add to order</button>
           </div>
         </li>
     </ul>
-    <div class="more"><h3>More on the menu</h3><p class="ph">Other dishes, sides and drinks to be added by the restaurant.</p></div>
+    <div class="more"><h3>More on the menu</h3><p>Ask on WhatsApp what else is available today.</p></div>
   </section>
 
   <section class="why" id="why" aria-labelledby="why-h">
@@ -329,13 +327,14 @@ textarea{resize:vertical;display:block}
 
         <div class="two time-people">
           <div class="field"><label for="time" id="time-l">Pickup time</label><input type="datetime-local" id="time" name="time" aria-describedby="time-e"><p class="err" id="time-e"></p></div>
-          <div class="field"><label for="people">People</label><input type="number" id="people" name="people" min="1" max="200" inputmode="numeric" value="2" aria-label="Number of people" aria-describedby="people-e"><p class="err" id="people-e"></p></div>
+          <div class="field" id="people-f"><label for="people">People</label><input type="number" id="people" name="people" min="1" max="200" inputmode="numeric" value="2" aria-label="Number of people" aria-describedby="people-e"><p class="err" id="people-e"></p></div>
         </div>
         <div class="two">
           <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-e"><p class="err" id="name-e"></p></div>
           <div class="field"><label for="phone">Phone</label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" aria-describedby="phone-e"><p class="err" id="phone-e"></p></div>
         </div>
-        <div class="field"><label for="notes" id="notes-l">Notes (optional)</label><textarea id="notes" name="notes" rows="2" placeholder="Pepper level, allergies" aria-describedby="notes-e"></textarea><p class="err" id="notes-e"></p></div>
+        <div class="field" id="address-f"><label for="address">Delivery address</label><input type="text" id="address" name="address" autocomplete="street-address" required aria-describedby="address-e"><p class="err" id="address-e"></p></div>
+        <div class="field"><label for="notes">Notes (optional)</label><textarea id="notes" name="notes" rows="2" placeholder="Pepper level, allergies"></textarea></div>
 
         <button class="btn btn-main send" type="submit">Continue on WhatsApp</button>
         <p class="after">WhatsApp opens with this written out. Press send, and the restaurant replies to confirm.</p>
@@ -349,17 +348,13 @@ textarea{resize:vertical;display:block}
     <div class="find-facts">
       <div>
         <h3>Address</h3>
-        <address><span class="ph">[Street number and name]</span><br>Off Freedom Way,<br>Lekki Phase 1, Lagos</address>
+        <address>Off Freedom Way,<br>Lekki Phase 1, Lagos</address>
         <h3>Phone and WhatsApp</h3>
         <p class="ph">+234 XXX XXX XXXX</p>
       </div>
       <div>
-        <h3>Opening hours <span class="confirm">to confirm</span></h3>
-        <table class="hours">
-          <tr><th scope="row">Monday to Thursday</th><td><span class="ph">11am to 10pm</span></td></tr>
-          <tr><th scope="row">Friday and Saturday</th><td><span class="ph">11am to 11pm</span></td></tr>
-          <tr><th scope="row">Sunday</th><td><span class="ph">1pm to 10pm</span></td></tr>
-        </table>
+        <h3>Opening hours</h3>
+        <p>Ask on WhatsApp for today’s opening hours before you visit.</p>
       </div>
     </div>
     <iframe class="map" loading="lazy" title="Map of Freedom Way, Lekki Phase 1, Lagos" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Freedom+Way,+Lekki+Phase+1,+Lagos,+Nigeria&amp;z=15&amp;output=embed"></iframe>
@@ -371,7 +366,8 @@ textarea{resize:vertical;display:block}
   <p class="foot-name">The Kitchen, Lekki</p>
   <p>© 2026</p>
   <p>Sample design by Abdulmaleek</p>
-  <ul class="social" aria-label="Social media (placeholder links)">
+  <!-- Hidden until the restaurant's real profile links are added. Remove "hidden" then. -->
+  <ul class="social" hidden aria-label="Social media (placeholder links)">
       <li><a href="#" data-soon aria-label="Instagram (placeholder)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.200"/><circle cx="17.200" cy="6.800" r=".7" fill="currentColor"/></svg></a></li>
       <li><a href="#" data-soon aria-label="Facebook (placeholder)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.700 22v-8.300h2.800l.5-3.400h-3.300V8.200c0-1 .4-1.800 1.900-1.800H17V3.300A17 17 0 0 0 14.700 3c-2.700 0-4.500 1.700-4.500 4.700v2.600H7.200v3.400h3V22z"/></svg></a></li>
       <li><a href="#" data-soon aria-label="TikTok (placeholder)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 2h-3.400v13.500a2.700 2.700 0 1 1-2.700-2.700c.3 0 .6 0 .8.100V9.400a6.200 6.200 0 1 0 5.300 6.100V8.600a7.500 7.500 0 0 0 4.400 1.400V6.600A4.400 4.400 0 0 1 16 2z"/></svg></a></li>
@@ -381,8 +377,9 @@ textarea{resize:vertical;display:block}
 <div class="bar off" id="bar"><span id="bar-text" role="status"></span><a class="btn btn-main" href="#order">Finish order</a></div>
 
 <script>
-// The restaurant's WhatsApp number: international format, digits only, no + (e.g. 2348012345678)
-const WHATSAPP_NUMBER = "234XXXXXXXXXX";
+// WhatsApp number every link and the order docket use: international format, digits only, no +
+// This is the designer's number while the site is a sample. Swap in the restaurant's at launch.
+const WHATSAPP_NUMBER = "2349132999117";
 
 const $ = id => document.getElementById(id);
 const waLink = text => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
@@ -394,7 +391,7 @@ document.querySelectorAll("[data-wa]").forEach(a => {
 document.querySelectorAll("[data-soon]").forEach(a => a.addEventListener("click", e => e.preventDefault()));
 
 /* Preview banner */
-const KEY = "kitchen-preview-dismissed";
+const KEY = "kitchen-preview-dismissed-2";
 try { if (localStorage.getItem(KEY)) $("preview").hidden = true; } catch {}
 $("preview-close").addEventListener("click", () => {
   $("preview").hidden = true;
@@ -452,17 +449,18 @@ function syncForm() {
   $("how").hidden = table;
   $("items-l").textContent = table ? "Items (optional, to order ahead)" : "Items";
   $("time-l").textContent = table ? "Arrival time" : delivery ? "Delivery time" : "Pickup time";
-  $("notes-l").textContent = !table && delivery ? "Delivery address and notes" : "Notes (optional)";
-  $("notes").placeholder = !table && delivery ? "Your address, pepper level, allergies" : "Pepper level, allergies";
+  $("people-f").hidden = !table;
+  $("address-f").hidden = table || !delivery;
   if (table) setError("items", "");
-  setError("notes", "");
+  if (!table) setError("people", "");
+  if (table || !delivery) setError("address", "");
 }
 form.addEventListener("change", e => { if (e.target.type === "radio") syncForm(); });
-form.addEventListener("input", e => { if ($(e.target.id + "-e")) setError(e.target.id, ""); $("done").hidden = true; });
+form.addEventListener("input", e => { if (e.target.id && $(e.target.id + "-e")) setError(e.target.id, ""); $("done").hidden = true; });
 
 form.addEventListener("submit", e => {
   e.preventDefault();
-  const table = picked("type") === "table", how = picked("how");
+  const table = picked("type") === "table", how = picked("how"), delivery = !table && how === "Delivery";
   const v = id => $(id).value.trim();
   const items = Object.keys(qty).filter(k => qty[k]).map(k => `${qty[k]} x ${DISHES[k]}`);
   const people = Number(v("people"));
@@ -470,10 +468,10 @@ form.addEventListener("submit", e => {
   const checks = [
     ["items", table || items.length ? "" : "Add at least one dish with the + buttons."],
     ["time", !v("time") ? "Choose a day and time." : new Date(v("time")) < new Date() ? "That time has passed. Choose a later one." : ""],
-    ["people", Number.isInteger(people) && people >= 1 && people <= 200 ? "" : "Enter a number from 1 to 200."],
+    ["people", !table || Number.isInteger(people) && people >= 1 && people <= 200 ? "" : "Enter a number from 1 to 200."],
     ["name", v("name") ? "" : "Enter your name."],
     ["phone", v("phone").replace(/\D/g, "").length >= 10 ? "" : "Enter a phone number with at least 10 digits."],
-    ["notes", !table && how === "Delivery" && !v("notes") ? "Add your delivery address here." : ""]
+    ["address", delivery && !v("address") ? "Enter your delivery address." : ""]
   ];
   checks.forEach(([id, msg]) => setError(id, msg));
   const bad = checks.find(c => c[1]);
@@ -486,8 +484,9 @@ form.addEventListener("submit", e => {
     `Phone: ${v("phone")}`,
     items.length && `Items: ${items.join(", ")}, with free sides`,
     `${table ? "Arrival" : how} time: ${when}`,
-    `Number of people: ${people}`,
-    v("notes") && `Notes: ${v("notes")}`
+    delivery && `Delivery address: ${v("address")}`,
+    table && `Number of people: ${people}`,
+    !!v("notes") && `Notes: ${v("notes")}`
   ].filter(l => l || l === "").join("\n");
 
   const url = waLink(text);
